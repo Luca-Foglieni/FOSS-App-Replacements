@@ -52,3 +52,7 @@ I bias apps that are minimalistic and have good and modern UI/UX.
  - **LibreTorrent** is a full-featured torrent client for Android. [[source]](https://gitlab.com/proninyaroslav/libretorrent)
 
 - **Barcode Scanner** is an Android app that allows you to read and generate barcodes for Android. [[source]](https://gitlab.com/proninyaroslav/libretorrent)
+
+ - **Neo Store** is a modern and feature-rich [F-Droid](https://f-droid.org/) client for Android. [[source]](https://github.com/NeoApplications/Neo-Store)
+
+ - **[NotallyX](https://crustack.github.io/NotallyX/)** is a Minimalistic note taking app for Android. It's very similar to [Google Keep](https://keep.google.com/) [[source]](https://github.com/Crustack/NotallyX)
